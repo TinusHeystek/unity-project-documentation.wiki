@@ -1,3 +1,6 @@
+- [Home](https://github.com/TinusHeystek/unity-project-documentation/wiki/Introduction)
+- [GPT Discussions](https://github.com/TinusHeystek/unity-project-documentation/wiki/GPT-Discussions)
+  - [Initial Unity Projects Documentation](https://github.com/TinusHeystek/unity-project-documentation/wiki/GPT-Initial-Unity-Projects-Documentation)
 - [Introduction](https://github.com/TinusHeystek/unity-project-documentation/wiki/Introduction)
   - [Overview](https://github.com/TinusHeystek/unity-project-documentation/wiki/Introduction-Overview)
   - [Objectives](https://github.com/TinusHeystek/unity-project-documentation/wiki/Introduction-Objectives)
