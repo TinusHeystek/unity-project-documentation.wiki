@@ -1,2 +1,4 @@
-- [Introduction](https://github.com/username/repo/wiki/Introduction)
-- [Game Objects](https://github.com/username/repo/wiki/Game-Objects)
+- [Introduction](https://github.com/TinusHeystek/unity-project-documentation/wiki/Introduction)
+  - [Game Objects](https://github.com/username/repo/wiki/Game-Objects)
+- [Introduction](https://github.com/TinusHeystek/unity-project-documentation/wiki/Introduction)
+  - [Game Objects](https://github.com/username/repo/wiki/Game-Objects)
