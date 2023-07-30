@@ -39,3 +39,6 @@
 - [Testing](https://github.com/TinusHeystek/unity-project-documentation/wiki/Testing)
   - [Debugging](https://github.com/TinusHeystek/unity-project-documentation/wiki/Testing-Debugging)
   - [Unit Testing](https://github.com/TinusHeystek/unity-project-documentation/wiki/Testing-Unit-Testing)
+- [Deployment](https://github.com/TinusHeystek/unity-project-documentation/wiki/Deployment)
+  - [Building](https://github.com/TinusHeystek/unity-project-documentation/wiki/Deployment-Building)
+  - [Distribution](https://github.com/TinusHeystek/unity-project-documentation/wiki/Deployment-Distribution)
